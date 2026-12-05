@@ -93,5 +93,7 @@ plt.show()
 ```
 
 ### Output:
+<img width="1454" height="1376" alt="image" src="https://github.com/user-attachments/assets/602df990-bca0-4be0-982b-ea15092b2185" />
 
 ### Result:
+Therefore, Link Analysis using HITS Algorithm in Python is implemented and executed successfully.
